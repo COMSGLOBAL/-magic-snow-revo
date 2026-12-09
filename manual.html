@@ -604,7 +604,80 @@
 
               ${extra(m)}
 
-              ${important(m)}
+              
+${important(m)}
+
+${m.id === 3 ? `
+  <div style="
+    border:1px solid #D4E3BF;
+    border-left:4px solid #00754A;
+    border-radius:8px;
+    padding:12px;
+    margin:14px 0;
+    break-inside:avoid;
+    page-break-inside:avoid;
+  ">
+
+    <h3 style="color:#00754A;margin-top:0;">
+      IMPORTANTE | DESPUÉS DE REALIZAR EL COBRO
+    </h3>
+
+    <p>
+      Una vez efectuado el pago, cierra correctamente
+      la pantalla para continuar trabajando en REVO.
+    </p>
+
+    <div style="display:flex;align-items:center;gap:15px;">
+
+      <img
+        src="./Captura%20de%20pantalla%202026-12-09%20130829.png"
+        alt="Cómo cerrar correctamente la pantalla de cobro"
+        style="width:38mm;height:auto;flex-shrink:0;border-radius:6px;"
+      >
+
+      <div style="flex:1;">
+
+        <div style="
+          background:#EAF3E5;
+          padding:12px;
+          border-radius:6px;
+          margin-bottom:10px;
+        ">
+
+          <h3 style="color:#00754A;margin-top:0;">
+            ✓ CORRECTO
+          </h3>
+
+          <p>
+            Pulsa la cruz (X) de la esquina superior derecha.
+          </p>
+
+        </div>
+
+        <div style="
+          background:#FCE8E8;
+          padding:12px;
+          border-radius:6px;
+        ">
+
+          <h3 style="color:#C62828;margin-top:0;">
+            ✕ INCORRECTO
+          </h3>
+
+          <p>
+            NO utilices los botones del panel negro inferior,
+            ya que te sacarán de la aplicación.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+` : ""}
+
 
               ${checklist(m)}
 
