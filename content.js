@@ -278,15 +278,21 @@ const APP_CONTENT = {
         },
 
         {
-          time: "01:11",
-          title: "Utilizar el lector de tarjetas",
-          text: "Utiliza el lector del datáfono y completa el cobro con normalidad."
-        }
+  time: "01:11",
+  title: "Utilizar el lector de tarjetas",
+  text: "Utiliza el lector del datáfono y completa el cobro con normalidad."
+},
+
+{
+  time: "",
+  title: "Cerrar correctamente la pantalla de cobro",
+  text: "Una vez efectuado el pago, es importante pulsar la cruz de la esquina superior derecha para cerrar la pantalla correctamente. No utilices los botones del panel negro inferior del datáfono, ya que te sacarán de la aplicación."
+}
 
       ],
 
       important: [
-
+"🚨 Una vez efectuado el pago, pulsa siempre la cruz de la esquina superior derecha. NO utilices los botones del panel negro inferior, ya que te sacarán de la aplicación.",
         "Comprueba los productos y cantidades antes de cobrar.",
 
         "Aplica descuentos únicamente cuando corresponda.",
