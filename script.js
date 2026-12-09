@@ -1050,7 +1050,63 @@
           ${renderVideo(m)}
           ${renderSteps(m)}
           ${renderExtra(m)}
-          ${renderImportant(m)}
+          
+${renderImportant(m)}
+
+${m.id === 3 ? `
+  <section class="panel" style="border-left:5px solid #00754A;">
+
+    <h3 style="color:#00754A;">
+      🚨 IMPORTANTE | DESPUÉS DE REALIZAR EL COBRO
+    </h3>
+
+    <p>
+      Una vez efectuado el pago, pulsa siempre la cruz
+      de la esquina superior derecha.
+    </p>
+
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:25px;">
+
+      <img
+        src="./Captura%20de%20pantalla%202026-12-09%20130829.png"
+        alt="Instrucciones para cerrar correctamente la pantalla de cobro"
+        style="width:100%;max-width:280px;height:auto;border-radius:12px;"
+      >
+
+      <div style="flex:1;min-width:220px;">
+
+        <div style="background:#EAF3E5;padding:20px;border-radius:12px;margin-bottom:15px;">
+
+          <h3 style="color:#00754A;">
+            ✅ CORRECTO
+          </h3>
+
+          <p>
+            Pulsa la cruz (X) de la esquina superior derecha.
+          </p>
+
+        </div>
+
+        <div style="background:#FCE8E8;padding:20px;border-radius:12px;">
+
+          <h3 style="color:#C62828;">
+            ❌ INCORRECTO
+          </h3>
+
+          <p>
+            NO utilices los botones del panel negro inferior,
+            ya que te sacarán de la aplicación.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+` : ""}
+
           ${renderSimulator(m)}
           ${renderChecklist(m)}
         `
